@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Local Vercel state
+.vercel/
+
+# Environment variables
+.env
+.env.*
+
+# Private local report PDF (copy stays safe in Downloads)
+AnimeVerse_Project_Report.pdf
+public/AnimeVerse_Project_Report.pdf
+
+# OS / Editor
+.DS_Store
+Thumbs.db
